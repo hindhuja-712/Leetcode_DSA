@@ -11,12 +11,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
+| [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
+| [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 ## String
 |  |
 | ------- |
@@ -46,8 +48,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
+| [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
+## Sorting
+|  |
+| ------- |
+| [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 <!---LeetCode Topics End-->
