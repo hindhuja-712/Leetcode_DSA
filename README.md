@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
+| [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Stack
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
+| [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
+| [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Matrix
 |  |
 | ------- |
