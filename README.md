@@ -64,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1791-find-center-of-star-graph) |
+## Math
+|  |
+| ------- |
+| [3870-count-commas-in-range](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3870-count-commas-in-range) |
 <!---LeetCode Topics End-->
