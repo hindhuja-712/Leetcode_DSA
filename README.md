@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
+| [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Stack
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
+| [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Bit Manipulation
 |  |
