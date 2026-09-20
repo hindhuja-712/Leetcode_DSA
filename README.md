@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
+| [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
@@ -75,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0984-string-without-aaa-or-bbb](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0984-string-without-aaa-or-bbb) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
