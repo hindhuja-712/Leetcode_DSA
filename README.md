@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
+| [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 ## Hash Table
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 ## Graph Theory
 |  |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
+| [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -105,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
