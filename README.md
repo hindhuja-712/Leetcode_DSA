@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1109-corporate-flight-bookings) |
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3870-count-commas-in-range) |
 ## Greedy
 |  |
