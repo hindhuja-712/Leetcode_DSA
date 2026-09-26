@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3870-count-commas-in-range) |
 ## Greedy
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
+## Enumeration
+|  |
+| ------- |
+| [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 <!---LeetCode Topics End-->
