@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
+| [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 | [0890-find-and-replace-pattern](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0890-find-and-replace-pattern) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 | [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 ## Graph Theory
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -128,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Heap (Priority Queue)
@@ -146,4 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
