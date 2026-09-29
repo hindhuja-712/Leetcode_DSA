@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0013-roman-to-integer) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 | [0890-find-and-replace-pattern](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0890-find-and-replace-pattern) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0013-roman-to-integer) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
