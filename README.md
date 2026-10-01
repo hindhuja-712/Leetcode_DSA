@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
+| [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
 ## Sorting
 |  |
 | ------- |
@@ -164,8 +166,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0127-word-ladder) |
+| [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
 ## Bidirectional Search
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0127-word-ladder) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
