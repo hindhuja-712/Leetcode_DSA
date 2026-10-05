@@ -182,4 +182,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
