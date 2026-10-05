@@ -186,4 +186,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0175-combine-two-tables) |
+| [1683-invalid-tweets](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
