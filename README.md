@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0443-string-compression) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 | [0890-find-and-replace-pattern](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0890-find-and-replace-pattern) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0984-string-without-aaa-or-bbb](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0984-string-without-aaa-or-bbb) |
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0984-string-without-aaa-or-bbb](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0984-string-without-aaa-or-bbb) |
 ## Divide and Conquer
 |  |
@@ -156,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Binary Search
 |  |
