@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0386-lexicographical-numbers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0386-lexicographical-numbers) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 ## Two Pointers
 |  |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
+| [0386-lexicographical-numbers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0386-lexicographical-numbers) |
 ## Union-Find
 |  |
 | ------- |
