@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0392-is-subsequence](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0443-string-compression) |
+| [0876-middle-of-the-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
@@ -229,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
