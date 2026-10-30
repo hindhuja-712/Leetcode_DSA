@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0234-palindrome-linked-list) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0234-palindrome-linked-list) |
 | [0392-is-subsequence](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -244,4 +247,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
