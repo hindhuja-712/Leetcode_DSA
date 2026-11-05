@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
 | [0692-top-k-frequent-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0692-top-k-frequent-words) |
 | [0890-find-and-replace-pattern](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0890-find-and-replace-pattern) |
+| [0896-monotonic-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0896-monotonic-array) |
 | [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1109-corporate-flight-bookings) |
 | [1528-shuffle-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1528-shuffle-string) |
