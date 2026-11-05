@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3827-count-monobit-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3827-count-monobit-integers) |
 ## Trie
 |  |
 | ------- |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
+| [3827-count-monobit-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3827-count-monobit-integers) |
 ## Bracket Sequences
 |  |
 | ------- |
