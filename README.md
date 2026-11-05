@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1492-the-kth-factor-of-n](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1492-the-kth-factor-of-n) |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
