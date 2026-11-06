@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1492-the-kth-factor-of-n](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
+| [2843-count-symmetric-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2843-count-symmetric-integers) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
+| [2843-count-symmetric-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2843-count-symmetric-integers) |
 | [3827-count-monobit-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3827-count-monobit-integers) |
 ## Bracket Sequences
 |  |
