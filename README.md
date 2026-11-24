@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3668-restore-finishing-order](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3668-restore-finishing-order) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2843-count-symmetric-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2843-count-symmetric-integers) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3870-count-commas-in-range) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3364-minimum-positive-sum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Counting
 |  |
 | ------- |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2843-count-symmetric-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2843-count-symmetric-integers) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3827-count-monobit-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3827-count-monobit-integers) |
 ## Bracket Sequences
 |  |
@@ -277,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1492-the-kth-factor-of-n) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prime Factorization
 |  |
 | ------- |
