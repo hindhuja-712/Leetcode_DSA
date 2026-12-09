@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
+| [0303-range-sum-query-immutable](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0303-range-sum-query-immutable) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [0648-replace-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0648-replace-words) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
 | [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1109-corporate-flight-bookings) |
@@ -290,4 +292,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1492-the-kth-factor-of-n) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
