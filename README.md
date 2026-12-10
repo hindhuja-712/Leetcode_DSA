@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0890-find-and-replace-pattern) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2295-replace-elements-in-an-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
