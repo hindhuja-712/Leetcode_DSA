@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1854-maximum-population-year](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1854-maximum-population-year) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
