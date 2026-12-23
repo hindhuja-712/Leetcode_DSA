@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0179-largest-number) |
 | [0200-number-of-islands](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0200-number-of-islands) |
 | [0303-range-sum-query-immutable](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0303-range-sum-query-immutable) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0013-roman-to-integer) |
 | [0127-word-ladder](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0127-word-ladder) |
+| [0179-largest-number](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0392-is-subsequence](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0443-string-compression) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0179-largest-number) |
 | [0692-top-k-frequent-words](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0692-top-k-frequent-words) |
 | [1094-car-pooling](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0179-largest-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0984-string-without-aaa-or-bbb](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0984-string-without-aaa-or-bbb) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
