@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3894-traffic-signal-color](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3894-traffic-signal-color](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Bit Manipulation
 |  |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
