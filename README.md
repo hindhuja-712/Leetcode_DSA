@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3110-score-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3110-score-of-a-string) |
 | [3163-string-compression-iii](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3163-string-compression-iii) |
