@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2465-number-of-distinct-averages](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2465-number-of-distinct-averages) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3668-restore-finishing-order) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
 | [3110-score-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3110-score-of-a-string) |
 | [3163-string-compression-iii](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3163-string-compression-iii) |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Counting
