@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2390-removing-stars-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2810-faulty-keyboard](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2810-faulty-keyboard) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0179-largest-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0984-string-without-aaa-or-bbb](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/0984-string-without-aaa-or-bbb) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2843-count-symmetric-integers](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/2843-count-symmetric-integers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hindhuja-712/Leetcode_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
